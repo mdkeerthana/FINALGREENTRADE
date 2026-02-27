@@ -5,7 +5,7 @@ dotenv.config();
 mongoose.connect(process.env.MONGO_URI).then(async () => {
   const User = require('./models/User');
   const user = await User.findOneAndUpdate(
-    { email: 'ananyaamg@gmail.com' },
+    { email: 'mdkeerthana10@gmail.com' },
     { isAdmin: true },
     { new: true }
   );
